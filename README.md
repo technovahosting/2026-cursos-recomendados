@@ -3,6 +3,11 @@
 Tres cursos gratuitos, en español, para aprender trabajando con un agente de IA
 (Claude Code). Cada uno se lee en el navegador, sin instalar nada para empezar.
 
+**Todos los cursos funcionan igual:** capítulos de unos 4 minutos con narración grabada (sigue
+sonando con el celular bloqueado) y música de fondo. Cada capítulo termina con tres preguntas, y el
+siguiente no se abre hasta acertarlas. Si fallas una, el botón **Repasar** te lleva a la parte que
+lo explica o vuelve a narrar el capítulo.
+
 | # | Curso | Duración | Para quién | Leer en la web | Repositorio |
 |---|---|---|---|---|---|
 | 1 | **Laravel 13 con un agente** | 40 h · 5 semanas | Quien programa algo de PHP y quiere el Laravel de hoy | [Abrir curso](https://technovahosting.github.io/2026-claude-laravel/) | [2026-claude-laravel](https://github.com/technovahosting/2026-claude-laravel) |
