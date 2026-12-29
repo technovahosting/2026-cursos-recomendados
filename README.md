@@ -3,7 +3,7 @@
 Tres cursos gratuitos, en español, para aprender trabajando con un agente de IA
 (Claude Code). Cada uno se lee en el navegador, sin instalar nada para empezar.
 
-**Todos los cursos funcionan igual:** capítulos de unos 4 minutos con narración grabada (sigue
+**Todos los cursos funcionan igual:** capítulos de unos 5 minutos con narración grabada (sigue
 sonando con el celular bloqueado) y música de fondo. Cada capítulo termina con tres preguntas, y el
 siguiente no se abre hasta acertarlas. Si fallas una, el botón **Repasar** te lleva a la parte que
 lo explica o vuelve a narrar el capítulo.
@@ -22,7 +22,7 @@ lo explica o vuelve a narrar el capítulo.
 2. **Docker** es la base para todo lo demás: se aprende primero a mano y
    después a dirigir al agente, sin perder el control de lo que hace.
 3. **Computación cuántica** es la ruta más completa y pulida: siete capítulos de
-   unos 4 minutos con narración grabada, música de fondo y simuladores que se mueven
+   unos 5 minutos con narración grabada, música de fondo y simuladores que se mueven
    solos; cada capítulo termina con tres preguntas y el siguiente no se abre hasta
    acertarlas. Además, prácticas con retos y ejercicios en Python que dicen si acertaste.
 
@@ -38,7 +38,7 @@ Uno a la vez. Empezar tres cursos juntos es la forma más segura de no terminar 
 
 | Orden | Curso | Por qué ahora | Meta realista |
 |---|---|---|---|
-| 1 | **[Computación cuántica](https://technovahosting.github.io/2026-claude-computacioncuantica/#cap1)** (el que va en curso) | Ya está empezado y es el más cómodo para estudiar en ratos cortos: capítulos de 4 minutos que siguen sonando con el celular bloqueado | **Un capítulo al día**: los 7 capítulos y las 2 prácticas en unas dos semanas. Después, la ruta de 8 semanas |
+| 1 | **[Computación cuántica](https://technovahosting.github.io/2026-claude-computacioncuantica/#cap1)** (el que va en curso) | Ya está empezado y es el más cómodo para estudiar en ratos cortos: capítulos de 5 minutos que siguen sonando con el celular bloqueado | **Un capítulo al día**: los 7 capítulos y las 2 prácticas en unas dos semanas. Después, la ruta de 8 semanas |
 | 2 | **[Docker con un agente](https://technovahosting.github.io/2026-claude-docker/)** | Es la base para desplegar cualquier sistema (Laravel, Next.js, bases de datos) igual en la PC y en el servidor | Semanas 1 a 4, unos 30 minutos al día |
 | 3 | **[Agentes para desarrollar software, con control](https://technovahosting.github.io/2026-claude-agentes/)** | Es lo que más se usa en el trabajo diario: pedir, revisar y probar lo que hace el agente, y comparar con un modelo local gratis | Cuando termines Docker (para entonces estará más completo) |
 
@@ -50,7 +50,7 @@ Uno a la vez. Empezar tres cursos juntos es la forma más segura de no terminar 
 El problema no es la fuerza de voluntad. TikTok está diseñado para que el siguiente video siempre
 gane. Lo que funciona es ponerle obstáculos a la distracción y quitárselos al estudio:
 
-1. **Estudio antes que scroll.** Primero el capítulo del día (4 minutos más el examen) y después TikTok,
+1. **Estudio antes que scroll.** Primero el capítulo del día (5 minutos más el examen) y después TikTok,
    como premio. Al revés no funciona: «un video más» se vuelve una hora.
 2. **Límite en el propio celular.** En Android, *Bienestar digital → Temporizadores de apps*.
    En iPhone, *Tiempo en pantalla → Límites de apps*. Ponle 20 minutos al día a TikTok.
