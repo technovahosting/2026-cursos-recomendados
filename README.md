@@ -49,7 +49,8 @@ del A1 al B2 en 24 capítulos de 5 minutos, con un mapa por tema (verde: así s�
 
 **Para los ratos en que abrirías TikTok:** [Crímenes en la cuadrícula](https://technovahosting.github.io/2026-juego-crimenes-cuadricula/)
 (8 casos de lógica) y los [Juegos cuánticos](https://technovahosting.github.io/2026-claude-computacioncuantica/#juegos)
-del curso de computación cuántica.
+del curso de computación cuántica. Para jugar en grupo, sin pantalla:
+[salas de escape para imprimir](https://technovahosting.github.io/2026-escape-rooms-imprimibles/) (museo, isla, relojero y laboratorio cuántico).
 
 ### Cuando el celular (TikTok, reels) se come el tiempo de estudio
 
@@ -80,3 +81,4 @@ gane. Lo que funciona es ponerle obstáculos a la distracción y quitárselos al
 - [Inglés para developers en 30 días](https://technovahosting.github.io/dev-english-30/)
 - [Inglés en mapas de colores, A1–B2](https://technovahosting.github.io/2026-ingles-mapas-colores/) (24 capítulos de 5 minutos)
 - [Crímenes en la cuadrícula](https://technovahosting.github.io/2026-juego-crimenes-cuadricula/) (juego de lógica, 8 casos)
+- [Salas de escape para imprimir](https://technovahosting.github.io/2026-escape-rooms-imprimibles/) (4 PDF de unos 60 minutos)
