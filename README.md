@@ -44,6 +44,12 @@ Uno a la vez. Empezar tres cursos juntos es la forma más segura de no terminar 
 
 **De reserva, en paralelo y sin presión:** [Inglés para developers en 30 días](https://technovahosting.github.io/dev-english-30/),
 10 minutos al día, porque casi toda la documentación nueva sale primero en inglés.
+Para la gramática de base, [Inglés en mapas de colores](https://technovahosting.github.io/2026-ingles-mapas-colores/):
+del A1 al B2 en 24 capítulos de 5 minutos, con un mapa por tema (verde: así sí; amarillo: ojo; rojo: el error típico).
+
+**Para los ratos en que abrirías TikTok:** [Crímenes en la cuadrícula](https://technovahosting.github.io/2026-juego-crimenes-cuadricula/)
+(8 casos de lógica) y los [Juegos cuánticos](https://technovahosting.github.io/2026-claude-computacioncuantica/#juegos)
+del curso de computación cuántica.
 
 ### Cuando el celular (TikTok, reels) se come el tiempo de estudio
 
@@ -72,3 +78,5 @@ gane. Lo que funciona es ponerle obstáculos a la distracción y quitárselos al
 - [Next.js con un agente](https://technovahosting.github.io/2026-claude-nextjs/) (28 h)
 - [Agentes para desarrollar software, con control](https://technovahosting.github.io/2026-claude-agentes/) (en preparación)
 - [Inglés para developers en 30 días](https://technovahosting.github.io/dev-english-30/)
+- [Inglés en mapas de colores, A1–B2](https://technovahosting.github.io/2026-ingles-mapas-colores/) (24 capítulos de 5 minutos)
+- [Crímenes en la cuadrícula](https://technovahosting.github.io/2026-juego-crimenes-cuadricula/) (juego de lógica, 8 casos)
